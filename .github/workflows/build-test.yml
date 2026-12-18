@@ -5,6 +5,10 @@ on: [push]
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}
+  queue: max
+
 jobs:
   build:
     name: Build Action
