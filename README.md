@@ -1,7 +1,7 @@
 # Webhook Sync
 
 [![Release](https://img.shields.io/github/v/release/Friedinger/webhook-sync?style=flat-square&color=blue)](https://github.com/Friedinger/webhook-sync/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/Friedinger/webhook-sync/build-test.yml?style=flat-square&label=Build%20and%20Test&color=lime)](https://github.com/Friedinger/webhook-sync/actions/workflows/build-test.yml)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/Friedinger/webhook-sync/check-release.yml?style=flat-square&label=Build%20and%20Test&color=lime)](https://github.com/Friedinger/webhook-sync/actions/workflows/check-release.yml)
 [![Last Commit](https://img.shields.io/github/last-commit/Friedinger/webhook-sync?style=flat-square&color=orange)](https://github.com/Friedinger/webhook-sync/commits/main)
 [![License: MIT](https://img.shields.io/github/license/Friedinger/webhook-sync?style=flat-square&color=yellow)](LICENSE)
 
