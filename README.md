@@ -18,7 +18,7 @@ Add the following step to your workflow:
 
 ```yaml
 - name: Webhook Sync
-  uses: Friedinger/webhook-sync@v1
+  uses: Friedinger/webhook-sync@d1e33e85350e77c1d0d4d10e75f066f21d7aa7a9 # v1.0.5
   with:
     github-token: ${{ secrets.WEBHOOK_TOKEN }}
     webhook-url: ${{ secrets.WEBHOOK_URL }}
@@ -52,7 +52,7 @@ jobs:
 
     steps:
       - name: Webhook Sync
-        uses: Friedinger/webhook-sync@v1
+        uses: Friedinger/webhook-sync@d1e33e85350e77c1d0d4d10e75f066f21d7aa7a9 # v1.0.5
         with:
           github-token: ${{ secrets.WEBHOOK_TOKEN }}
           webhook-url: ${{ secrets.WEBHOOK_URL }}
